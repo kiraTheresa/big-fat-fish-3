@@ -1,7 +1,8 @@
 {
   "name": "big-fat-fish",
-  "version": "1.7.1",
+  "version": "1.7.2",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node --env-file-if-exists=.env src/index.js",

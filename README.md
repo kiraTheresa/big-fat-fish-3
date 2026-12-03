@@ -72,3 +72,7 @@ docker compose up -d --build
 遇到失败或响应慢，先看 [日志与排障](docs/observability.md)。想改代码，看 [架构与开发](docs/architecture.md)；想改默认人设，看 [Prompt 文件](prompts/README.md)；其他细节都收在 [文档目录](docs/README.md)。
 
 本鱼的记性靠文件，长肉靠奶茶。请照顾好 `data/`，谢谢你啦。
+
+## 许可证
+
+大肥鱼由 kiraTheresa 开发，ChatGPT 协助。[MIT 许可证](LICENSE)仅适用于项目自有代码。
